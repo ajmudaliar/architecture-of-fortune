@@ -74,8 +74,6 @@ export function ConcentrationChart({ yearMetrics, width = 480, height = 340 }: P
 
     // End labels
     const last = yearMetrics[yearMetrics.length - 1]
-    const labelX = x(last.year) + 4
-
     svg.append('text')
       .attr('x', width - MARGIN.right)
       .attr('y', y(last.top1Share) - 6)
